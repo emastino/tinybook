@@ -145,3 +145,9 @@ kicad-cli pcb render --rotate " -45,0,30" --perspective --quality high --backgro
 - Restore the saved bookmark on boot (currently always starts at page 1)
 - Deep sleep with button wake to save battery
 - Page number within the current chapter
+
+## License
+
+[MIT](LICENSE), covering the firmware, tools and hardware design files. The included book text
+(*Frankenstein*) is public domain, and the third-party 3D models and XIAO symbol library keep
+their original licenses.
