@@ -169,8 +169,15 @@ msedge --headless=new --screenshot=docs/images/size_comparison.png --window-size
 - Restore the saved bookmark on boot (currently always starts at page 1)
 - Page number within the current chapter
 
+## Credits
+
+- Frankenstein graphic on the back of the PCB by **Rheo Gauthier**, from
+  [PublicDomainPictures.net](https://www.publicdomainpictures.net/en/view-image.php?image=240871&picture=frankenstein)
+  (CC0 Public Domain). Thank you!
+- *Frankenstein* text from [Standard Ebooks](https://standardebooks.org/ebooks/mary-shelley/frankenstein).
+
 ## License
 
 [MIT](LICENSE), covering the firmware, tools and hardware design files. The included book text
-(*Frankenstein*) is public domain, and the third-party 3D models and XIAO symbol library keep
+(*Frankenstein*) and the Frankenstein graphic on the PCB are public domain, and the third-party 3D models and XIAO symbol library keep
 their original licenses.
