@@ -108,6 +108,8 @@ The firmware checks at compile time that `book.h` was generated for the screen's
 and line count. Books much larger than Frankenstein may need a bigger app partition: add
 `board_build.partitions = huge_app.csv` to `platformio.ini`.
 
+See [tools/README.md](tools/README.md) for all options, the output format and troubleshooting.
+
 The included book is *Frankenstein* by Mary Shelley, from [Standard Ebooks](https://standardebooks.org/ebooks/mary-shelley/frankenstein) (public domain).
 
 ## Repository layout
