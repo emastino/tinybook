@@ -60,17 +60,19 @@ def read_png(path):
 
 
 def board_bbox(w, bpp, rows):
-    """Bounding box of solder-mask green pixels = the board outline."""
+    """Bounding box of solder-mask pixels = the board outline.
+    Works for dark masks (black, green, blue, purple): opaque, dark pixels.
+    Parts that overhang the edge (e.g. a USB-C plug) are light, so they're ignored."""
     x0 = y0 = 10 ** 9
     x1 = y1 = -1
     for y, r in enumerate(rows):
         for x in range(w):
             p = r[x * bpp:x * bpp + bpp]
             alpha = p[3] if bpp == 4 else 255
-            if alpha > 200 and p[1] > p[0] + 8 and p[1] > p[2] + 3 and p[1] < 110 and p[0] < 70:
+            if alpha > 200 and max(p[0], p[1], p[2]) < 90:
                 x0, x1, y0, y1 = min(x0, x), max(x1, x), min(y0, y), max(y1, y)
     if x1 < 0:
-        raise SystemExit("couldn't find the board (green solder mask) in the render")
+        raise SystemExit("couldn't find the board (dark solder mask) in the render")
     return x0, y0, x1 + 1, y1 + 1
 
 
