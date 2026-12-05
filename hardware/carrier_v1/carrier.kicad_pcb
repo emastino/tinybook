@@ -1541,7 +1541,7 @@
 		(at 116 73.8)
 		(descr "SMD pad as test Point, diameter 1.5mm")
 		(tags "test point SMD pad")
-		(property "Reference" "TP-GND"
+		(property "Reference" "TP-GND1"
 			(at -1.7 -0.1 90)
 			(layer "F.SilkS")
 			(uuid "0fd954b9-8ec3-471e-bdfd-8441df8f50bc")
@@ -2493,7 +2493,7 @@
 		(at 116 78.5)
 		(descr "SMD pad as test Point, diameter 1.5mm")
 		(tags "test point SMD pad")
-		(property "Reference" "TP-BAT+"
+		(property "Reference" "TP-BAT+1"
 			(at -1.7 -0.1 90)
 			(layer "F.SilkS")
 			(uuid "30c6901b-895c-4228-8c5b-8235a43fe694")
@@ -6893,14 +6893,6 @@
 		(layer "B.Cu")
 		(net 5)
 		(uuid "fa845e7a-669d-4928-ae0d-55af414eedc7")
-	)
-	(via
-		(at 143.265 90.6)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net 6)
-		(uuid "0f75eda2-98ab-4ce1-ba97-4b367f73963e")
 	)
 	(segment
 		(start 120.725 70.8)

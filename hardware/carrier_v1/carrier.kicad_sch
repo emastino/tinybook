@@ -4521,7 +4521,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c72e84b-ba10-4a4e-91aa-175f2901a9b4")
-		(property "Reference" "TP1"
+		(property "Reference" "TP-GND1"
 			(at 36.83 165.6079 0)
 			(effects
 				(font
@@ -4572,7 +4572,7 @@
 		(instances
 			(project ""
 				(path "/c2d454c5-fdcb-436e-bc0f-841f21873671"
-					(reference "TP1")
+					(reference "TP-GND1")
 					(unit 1)
 				)
 			)
@@ -4793,7 +4793,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6c3a72d6-9e94-42f8-837b-eeb93ef3a196")
-		(property "Reference" "TP3"
+		(property "Reference" "TP-BAT+1"
 			(at 46.99 75.4379 0)
 			(effects
 				(font
@@ -4844,7 +4844,7 @@
 		(instances
 			(project "carrier"
 				(path "/c2d454c5-fdcb-436e-bc0f-841f21873671"
-					(reference "TP3")
+					(reference "TP-BAT+1")
 					(unit 1)
 				)
 			)
@@ -5962,7 +5962,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ead3aa18-2a00-48f7-ad86-45c580eec145")
-		(property "Reference" "TP2"
+		(property "Reference" "TP-3V3"
 			(at 163.83 98.2979 0)
 			(effects
 				(font
@@ -6013,7 +6013,7 @@
 		(instances
 			(project "carrier"
 				(path "/c2d454c5-fdcb-436e-bc0f-841f21873671"
-					(reference "TP2")
+					(reference "TP-3V3")
 					(unit 1)
 				)
 			)
