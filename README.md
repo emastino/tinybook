@@ -90,6 +90,13 @@ pio device monitor      # serial log at 115200 baud
 | Scroll Up | Previous page |
 | Menu/Back | Not implemented yet (prints to serial) |
 
+After 20 s without a button press the display turns off and the ESP32-C3 goes to deep sleep;
+any button wakes it on the same page. (The breadboard build uses light sleep instead, since
+GPIO21 can't wake deep sleep.) Settings like the timeout are in `include/config.h`.
+
+While asleep the USB serial port disappears, so press a button to wake the board before
+uploading, or hold BOOT while plugging it in.
+
 ## Loading a book
 
 `tools/epub_to_header.py` converts an EPUB into `include/book.h`:
@@ -115,7 +122,8 @@ The included book is *Frankenstein* by Mary Shelley, from [Standard Ebooks](http
 ## Repository layout
 
 ```
-src/main.cpp            buttons, battery, page navigation
+src/main.cpp            buttons, battery, page navigation, sleep
+include/config.h        firmware settings (timings, sleep timeout)
 include/display_u8g2.h  screen layout and drawing
 include/pinout.h        pin assignments
 include/book.h          generated book text and chapter table
@@ -159,7 +167,6 @@ msedge --headless=new --screenshot=docs/images/size_comparison.png --window-size
 
 - Menu: cover → chapter list → chapter text
 - Restore the saved bookmark on boot (currently always starts at page 1)
-- Deep sleep with button wake to save battery
 - Page number within the current chapter
 
 ## License

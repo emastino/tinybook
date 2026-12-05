@@ -32,6 +32,12 @@ void display_init(unsigned int current_page_num);
 void display_update(unsigned int current_page_num, uint8_t battery_percent);
 void display_page(unsigned int current_page_num );
 void display_banner(unsigned int current_page_num, uint8_t battery_percent);
+void display_sleep();
+void display_wake();
+
+// Turn the panel off (keeps its RAM; draws a few uA) / back on
+void display_sleep() { u8g2.setPowerSave(1); }
+void display_wake()  { u8g2.setPowerSave(0); }
 
 void display_init(unsigned int current_page_num){
   // I2C
