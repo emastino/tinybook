@@ -33,6 +33,12 @@ These are pixel-exact renders made with the real U8g2 library (see [docs/mockup]
 |:---:|:---:|
 | <img src="docs/images/pcb_top.png" alt="PCB top" width="400"> | <img src="docs/images/pcb_bottom.png" alt="PCB bottom" width="400"> |
 
+<p align="center">
+  <img src="docs/images/size_comparison.png" alt="TinyBook board (40.0 x 29.7 mm) next to a US quarter (24.26 mm), to scale" width="640">
+</p>
+
+The board is 40.0 × 29.7 mm, a little bigger than a US quarter.
+
 The carrier board (KiCad 9, [hardware/carrier_v1](hardware/carrier_v1)) holds:
 
 - **U1** Seeed Studio XIAO ESP32-C3, surface-mounted on the back
@@ -137,6 +143,14 @@ P=hardware/carrier_v1/carrier.kicad_pcb
 kicad-cli pcb render --side top    --quality basic --background opaque -o docs/images/pcb_top.png    $P
 kicad-cli pcb render --side bottom --quality basic --background opaque -o docs/images/pcb_bottom.png $P
 kicad-cli pcb render --rotate " -45,0,30" --perspective --quality high --background opaque -o docs/images/pcb_3d.png $P
+```
+
+Size comparison (top render with a transparent background, then SVG to PNG with a browser):
+
+```sh
+kicad-cli pcb render --side top --quality basic --background transparent --width 1600 --height 1200 -o top.png $P
+python docs/mockup/make_size_comparison.py top.png --width-mm 40.0 --height-mm 29.7 -o size.svg
+msedge --headless=new --screenshot=docs/images/size_comparison.png --window-size=1800,892 size.svg
 ```
 
 ## Roadmap
